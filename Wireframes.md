@@ -1,1 +1,29 @@
 # Welcome to Todolist Wireframes:
+
+## Main page
+![image](https://user-images.githubusercontent.com/91270578/158270432-e7923017-cbe6-42fa-9499-b1d93db34f61.png)
+
+## Add project
+![image](https://user-images.githubusercontent.com/91270578/158270511-27b23394-6629-41fd-844d-e9bfcc45e982.png)
+
+## Edit project
+![image](https://user-images.githubusercontent.com/91270578/158270577-69546563-d9d5-4c0b-a4b1-98ecd2683a66.png)
+
+## Project Menu
+![image](https://user-images.githubusercontent.com/91270578/158270621-11f1b164-dd50-4cd4-aa0b-323eb319f628.png)
+
+## Add (and edit) task (main page)
+![image](https://user-images.githubusercontent.com/91270578/158271166-fdacbfb9-e6ef-463d-a32a-1806a122c6d8.png)
+
+## Task list
+![image](https://user-images.githubusercontent.com/91270578/158271109-c6738852-fa29-422b-91f8-9c3cbb2c9d04.png)
+
+## Task menu
+![image](https://user-images.githubusercontent.com/91270578/158271032-cd8b9cf7-025c-4c71-8177-5a709b234c06.png)
+
+## Comments modal (high-level notes)
+![image](https://user-images.githubusercontent.com/91270578/158271283-25f2c374-b3e2-4588-a406-a5ff0cd0a84d.png)
+
+## View, edit, delete comment
+![image](https://user-images.githubusercontent.com/91270578/158271408-f457f0cd-290f-4525-8cb8-fd14109ade4b.png)
+
