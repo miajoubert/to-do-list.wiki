@@ -22,7 +22,7 @@
 ![image](https://user-images.githubusercontent.com/91270578/158271647-8a650be8-0d96-423d-8e89-bb850415e621.png)
 
 ## Search
-![image](https://user-images.githubusercontent.com/91270578/158272150-7c626fac-b5c8-4bc0-87f9-509e4cb9bb90.png)
+![image](https://user-images.githubusercontent.com/91270578/158272253-14baea29-3605-4745-9a7b-fe58e71c27e8.png)
 
 ## User menu:
 ![image](https://user-images.githubusercontent.com/91270578/158271516-24765368-dea5-4c47-81cc-955de447d43a.png)
