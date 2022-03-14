@@ -13,7 +13,7 @@
 - Delete tasks
 
 ## Search
-- Create search by project or task name or description
+- Create search by project name or task name or description
 
 ## Sections (within projects)
 - Add sections
