@@ -21,11 +21,14 @@
 ## Task menu
 ![image](https://user-images.githubusercontent.com/91270578/158271647-8a650be8-0d96-423d-8e89-bb850415e621.png)
 
+## Search
+![image](https://user-images.githubusercontent.com/91270578/158272150-7c626fac-b5c8-4bc0-87f9-509e4cb9bb90.png)
+
+## User menu:
+![image](https://user-images.githubusercontent.com/91270578/158271516-24765368-dea5-4c47-81cc-955de447d43a.png)
+
 ## Comments modal (high-level notes)
 ![image](https://user-images.githubusercontent.com/91270578/158271283-25f2c374-b3e2-4588-a406-a5ff0cd0a84d.png)
 
 ## View, edit, delete comment
 ![image](https://user-images.githubusercontent.com/91270578/158271408-f457f0cd-290f-4525-8cb8-fd14109ade4b.png)
-
-## User menu:
-![image](https://user-images.githubusercontent.com/91270578/158271516-24765368-dea5-4c47-81cc-955de447d43a.png)
