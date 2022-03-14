@@ -1,5 +1,18 @@
 # Welcome to Todolist Wireframes:
 
+## Splash page
+![image](https://user-images.githubusercontent.com/91270578/158272830-6fd466cb-2341-49bf-b231-eb45ffa1f891.png)
+
+## Login form
+![image](https://user-images.githubusercontent.com/91270578/158272882-26bbb8ec-8009-4995-bfe3-725f1d0d631f.png)
+
+## Signup form (3 sections)
+![image](https://user-images.githubusercontent.com/91270578/158272927-727f18db-a780-4b7d-b010-b5a1f7150c80.png)
+&
+![image](https://user-images.githubusercontent.com/91270578/158273019-2e7b34d2-90b4-4d2c-9e98-e2108a863d87.png)
+& 
+![image](https://user-images.githubusercontent.com/91270578/158273080-4e2a6f18-604c-4de8-9c53-672ec2dde169.png)
+
 ## Main page
 ![image](https://user-images.githubusercontent.com/91270578/158270432-e7923017-cbe6-42fa-9499-b1d93db34f61.png)
 
