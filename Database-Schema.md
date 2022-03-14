@@ -2,47 +2,61 @@
 ![image](https://user-images.githubusercontent.com/91270578/158275421-9c01f747-4be4-479e-bcdb-e008fbfa0c1f.png)
 
 
-Table users {
-  id int [pk, increment]
-  email varchar[50]
-  username varchar[20]
-  hashed_password varchar
-  created_at timestamp
-}
+## Users
 
-Table projects {
-  id int [pk, increment]
-  user_id [fk]
-  title varchar
-  created_at timestamp
-  updated_at timestamp
-}
-Ref: projects.user_id > users.id 
+| Column Name     | Data Type | Details                         |
+| --------------- | --------- | ------------------------------- |        
+| id              | integer   | not null, pk                    |
+| email           | string    | maxLength: 50, not null         |
+| username        | string    | maxLength: 20, not null, unique |
+| hashed_password | string    | maxLength: 30, not null         |
 
-Table tasks {
-  id int [pk, increment]
-  project_id [fk]
-  task varchar
-  description varchar
-  created_at timestamp
-  updated_at timestamp
-}
-Ref: tasks.project_id > projects.id 
+## Projects
 
-Table sections {
-  id int [pk, increment]
-  project_id [fk]
-  section varchar
-  created_at timestamp
-  updated_at timestamp
-}
-Ref: sections.project_id > projects.id 
+| Column Name | Data Type | Details      |
+| ----------- | --------- | ------------ |        
+| id          | integer   | not null, pk |
+| user_id     | integer   | not null, fk |
+| title       | text      | not null     |
+| description | text      | not null     |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
 
-Table notes {
-  id int [pk, increment]
-  project_id [fk]
-  note varchar
-  created_at timestamp
-  updated_at timestamp
-}
-Ref: notes.project_id > projects.id 
+* `user_id` references `users` table
+
+## Tasks
+
+| Column Name | Data Type | Details      |
+| ----------- | --------- | ------------ |        
+| id          | integer   | not null, pk |
+| project_id  | integer   | not null, fk |
+| title       | text      | not null     |
+| description | text      | not null     |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
+
+* `project_id` references `projects` table
+
+## Sections
+
+| Column Name | Data Type | Details      |
+| ----------- | --------- | ------------ |        
+| id          | integer   | not null, pk |
+| project_id  | integer   | not null, fk |
+| section     | text      | not null     |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
+
+* `project_id` references `projects` table
+
+## Notes
+
+| Column Name | Data Type | Details      |
+| ----------- | --------- | ------------ |        
+| id          | integer   | not null, pk |
+| project_id  | integer   | not null, fk |
+| note        | text      | not null     |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
+
+* `project_id` references `projects` table
