@@ -15,8 +15,8 @@
 ## Search
 - Create search by project or task name or description
 
-## Notes
-- Add tasks
-- view tasks
-- Edit tasks
-- Delete tasks
+## Sections (within projects)
+- Add sections
+- View sections
+- Edit sections
+- Delete sections
