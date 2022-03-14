@@ -27,6 +27,9 @@
 ## User menu:
 ![image](https://user-images.githubusercontent.com/91270578/158271516-24765368-dea5-4c47-81cc-955de447d43a.png)
 
+## Project sections
+![image](https://user-images.githubusercontent.com/91270578/158272630-7c224fa8-66fe-4ab4-a2ee-4a73dc4a7bff.png)
+
 ## Comments modal (high-level notes)
 ![image](https://user-images.githubusercontent.com/91270578/158271283-25f2c374-b3e2-4588-a406-a5ff0cd0a84d.png)
 
