@@ -19,7 +19,7 @@
 ![image](https://user-images.githubusercontent.com/91270578/158271109-c6738852-fa29-422b-91f8-9c3cbb2c9d04.png)
 
 ## Task menu
-![image](https://user-images.githubusercontent.com/91270578/158271032-cd8b9cf7-025c-4c71-8177-5a709b234c06.png)
+![image](https://user-images.githubusercontent.com/91270578/158271647-8a650be8-0d96-423d-8e89-bb850415e621.png)
 
 ## Comments modal (high-level notes)
 ![image](https://user-images.githubusercontent.com/91270578/158271283-25f2c374-b3e2-4588-a406-a5ff0cd0a84d.png)
